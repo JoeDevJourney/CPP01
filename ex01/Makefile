@@ -6,12 +6,12 @@
 #    By: jbrandt <jbrandt@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/06/27 13:01:59 by jbrandt           #+#    #+#              #
-#    Updated: 2025/07/01 15:26:09 by jbrandt          ###   ########.fr        #
+#    Updated: 2025/07/01 17:38:00 by jbrandt          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 SRC = main.cpp \
-Zombiehorde.cpp \
+zombieHorde.cpp \
 Zombie.cpp
 OBJDIR = obj
 OBJ = $(addprefix $(OBJDIR)/, $(SRC:.cpp=.o))
